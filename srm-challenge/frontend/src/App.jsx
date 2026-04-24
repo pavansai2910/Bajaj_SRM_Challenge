@@ -95,7 +95,7 @@ function App() {
     }
 
     try {
-      const res = await fetch('http://localhost:3000/bfhl', {
+      const res = await fetch('https://bajaj-srm-challenge-rose.vercel.app/bfhl', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
